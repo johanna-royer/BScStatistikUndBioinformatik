@@ -386,7 +386,7 @@ Ein häufiger Fehler ist es, Variablen, die eigentlich metrisch sind, in Klassen
 
 Kennzahlen\marginnote{Lage: Mittelwert, Median. Streuung: Varianz, Standardabweichung, Quantile.} sind Rechenvorschriften wie der Mittelwert oder die Standardabweichung, die eine Eigenschaft eines Datensatzes in einer Zahl zusammenfassen. Sie machen Daten überschaubar und erlauben es, Datensätze miteinander zu vergleichen.
 
-\begin{figure}[!t]
+\begin{figure}[b]
 \begin{center}
 <<k3-anscombe, echo=FALSE, fig.width=5.2, fig.height=4.5>>=
 par(mfrow = c(2, 2), mar = c(3.5, 3.5, 1.8, 0.5), mgp = c(2.2, 0.7, 0), las = 1, cex = 0.95, cex.main = 1)
