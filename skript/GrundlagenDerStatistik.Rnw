@@ -1371,7 +1371,7 @@ sum(p <= 0.05)
 sum(p.adjust(p, method = "holm") <= 0.05)
 @
 
-<<multtest, echo=FALSE, fig.width=6, fig.height=2.8, fig.cap="Multiples Testen. a) Die p-Werte der 100 Tests ohne Effekt aus dem R-Beispiel. Die Punkte unter der gestrichelten Linie ($\\alpha = 0.05$) sind falsch positiv, unter der Bonferroni-Grenze ($0.05/100$) liegt keiner. b) Wahrscheinlichkeit, mindestens ein falsch positives Ergebnis zu erhalten, in Abhängigkeit von der Zahl der Tests, ohne Korrektur ($1 - 0.95^k$) und mit Bonferroni-Korrektur.\\label{fig: multtest}">>=
+<<multtest, echo=FALSE, fig.width=6, fig.height=2.8, fig.cap="Multiples Testen. a) Die p-Werte der 100 Tests ohne Effekt aus dem R-Beispiel. Die Punkte unter der gestrichelten Linie ($\\alpha = 0.05$) sind falsch positiv, unter der Bonferroni-Grenze ($0.05/100$, gepunktete Linie) liegt keiner. b) Wahrscheinlichkeit, mindestens ein falsch positives Ergebnis zu erhalten, in Abhängigkeit von der Zahl der Tests, ohne Korrektur ($1 - 0.95^k$) und mit Bonferroni-Korrektur.\\label{fig: multtest}">>=
 par(mfrow = c(1, 2), mar = c(4, 5, 2, 1), cex.main = 1)
 plot(p, pch = 16, cex = 0.6, log = "y", las = 1, ylim = c(1e-4, 1), yaxt = "n",
      col = ifelse(p <= 0.05, "tomato", "steelblue"),
